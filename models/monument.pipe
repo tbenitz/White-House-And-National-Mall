@@ -1,0 +1,10 @@
+# Washington Monument. Coordinates in metres. 55'1.5" base, 34'5" crown, 55' pyramidion.
+_first = cone(11.899,10.557,45.72,segs=4,rot=(0,0,45),z0=0)
+first_campaign = _first | cut(box(3,4,6,at=(8,0,2.9))) | mat(color=(0.81,0.769,0.689),roughness=.85)
+second_campaign = cone(10.557,7.64,104.3,segs=4,rot=(0,0,45),z0=45.72) | mat(color=(0.90,0.861,0.791),roughness=.79)
+_gallery = cone(7.64,7.433,5.5,segs=4,rot=(0,0,45),z0=150.02) | cut(box(8.9,8.9,4.7,at=(0,0,152.85)))
+ | cut(box(15,0.96,1.2,at=[(0,s*1.55,153.52) for s in (-1,1)]))
+ | cut(box(.96,15,1.2,at=[(s*1.55,0,153.52) for s in (-1,1)]))
+gallery = _gallery | mat(color=(0.89,0.853,0.76),roughness=.73)
+pyramidion = cone(7.433,.07,13.68,segs=4,z0=155.52,rot=(0,0,45)) | mat(color=(0.89,0.853,0.76),roughness=.67)
+apex = cone(.07,0,.095,segs=4,z0=169.20,rot=(0,0,45)) | mat("aluminum")

@@ -1,0 +1,97 @@
+Stop ID,Display name,Section,Viewer east m,Viewer south m,Bearing,Pitch,Documentation,Interpretation
+lincoln,Lincoln Memorial,Lincoln Memorial,-1191,23.5,270,8,LINCOLN.md,Thirty-six Doric columns surround the chamber. Follow the steps to the statue or approach the museum entrance beside them.
+l-steps,Memorial steps,Lincoln Memorial,-1243,23.5,270,15,LINCOLN.md,Follow the steps up to Lincoln. The museum entrance is to the right of the lower flight.
+l-chamber,Lincoln Memorial chamber,Lincoln Memorial,-1284,23.5,270,20,LINCOLN.md,Daniel Chester French designed the seated Lincoln. His figure looks east along the Reflecting Pool.
+l-address,Gettysburg Address,Lincoln Memorial,-1292,34.5,180,27,LINCOLN.md,"Lincoln spoke at Gettysburg on November 19, 1863. Above the words, Jules Guérin painted Emancipation."
+l-inaugural,Second Inaugural Address,Lincoln Memorial,-1292,12.5,0,27,LINCOLN.md,"Lincoln spoke these words on March 4, 1865. The mural above the inscription is Unity."
+l-museum,Lincoln Memorial undercroft,Lincoln Memorial,-1268,6.5,270,0,LINCOLN.md,Walk west through the glass gallery to view the foundations. This interpretation uses original exhibits.
+l-exhibits,Undercroft exhibits,Lincoln Memorial,-1280.1,28.8,90,4,LINCOLN.md,"Study a reduced 1865 life cast of Lincoln, then walk along the wall to trace the history of the memorial."
+l-pool,View down the Reflecting Pool,Lincoln Memorial,-1275,23.5,90,-2,LINCOLN.md,The sightline runs east toward the Washington Monument and the Capitol.
+l-foundation,Foundations gallery,Lincoln Memorial,-1286.6,23.5,270,4,LINCOLN.md,A grid of board-formed concrete piers carries the chamber above. The glass separates the viewing gallery from the foundations.
+whitehouse,The White House,White House,-110.5,-822,0,5,PRESIDENT.md,"A historical view of the South Portico and the earlier East Wing, before the 2025 changes. Explore public rooms and a separate Oval Office exhibit."
+wNorth,North Portico,White House,-110.5,-959,180,12,PRESIDENT.md,The porticoes were added after the original house was rebuilt. This commemorative model shows the pre-2025 wings.
+wPark,Lafayette Square,White House,-113.5,-1124,174,4,PRESIDENT.md,Clark Mills depicted Andrew Jackson at the Battle of New Orleans. Four additional monuments honor European allies of the American Revolution.
+wEllipse,The Ellipse,White House,-110.5,-556,0,0,PRESIDENT.md,This open lawn anchors President’s Park South. The Zero Milestone stands along its northern edge.
+wEntrance,Entrance Hall,White House,-110.5,-916.4,180,6,PRESIDENT.md,The Grand Foyer once displayed objects from the Lewis and Clark expedition. This tour interprets publicly photographed spaces.
+wCross,Cross Hall,White House,-121.5,-907,90,4,PRESIDENT.md,The central corridor links the East Room and State Dining Room. A Tiffany glass screen once divided these halls.
+wEast,East Room,White House,-93.5,-915.6,163,8,PRESIDENT.md,James Hoban’s public audience room is still used for ceremonies. Three crystal chandeliers and gold curtains distinguish this setting.
+wRed,Red Room,White House,-120.5,-903,175,4,PRESIDENT.md,The red silk parlor has served as a music room and an intimate setting for receptions.
+wBlue,Blue Room,White House,-113.0,-901.7,158,5,PRESIDENT.md,An oval reception room with blue upholstery and gilt trim. James Monroe commissioned French furnishings after the War of 1812.
+wGreen,Green Room,White House,-100.5,-903,184,3,PRESIDENT.md,"Originally planned as a dining room, it became a card room under James Monroe. Green silk and Federal furniture define this interpretation."
+wDining,State Dining Room,White House,-125.7,-908.1,203,5,PRESIDENT.md,The 1902 renovation enlarged the room for official dinners. See George P. A. Healy’s 1869 portrait of Lincoln.
+wGround,Ground Floor Corridor,White House,-103.5,-907,90,1,PRESIDENT.md,"A museum route leads to the Library, Vermeil Room and China Room. Use the marked end of the corridor to return to the State Floor."
+wLibrary,Library,White House,-91.7,-909.8,0,1,PRESIDENT.md,"Bookcases, mahogany furniture and a reading table evoke the library installed in 1935."
+wVermeil,Vermeil Room,White House,-91.5,-903,180,2,PRESIDENT.md,Vermeil is silver covered with gold. Gilt vessels are displayed against pale yellow walls.
+wChina,China Room,White House,-100.5,-903,180,2,PRESIDENT.md,Edith Wilson established this display of presidential china in 1917. The portrait of Grace Coolidge is by Howard Chandler Christy.
+wOval,Oval Office exhibit,White House,-109.3,-909.9,193,1,PRESIDENT.md,A separate museum installation with the room’s documented proportions. The décor draws on several administrations. Return at the fireplace.
+capitol,United States Capitol,U.S. Capitol,2112,-36.5,90,14,CAPITOL.md,Look for the Statue of Freedom on the dome. Continue up the central western staircase to visit the Rotunda. The interior connections are interpretive.
+cWest,West Front terrace,U.S. Capitol,2240,-36.5,90,9,CAPITOL.md,"Climb the west steps for a view of the Mall. The doors lead to a gallery of public and historic spaces, with interpretive connections."
+cEast,East Front plaza,U.S. Capitol,2352,-32.5,272,15,CAPITOL.md,The underground Visitor Center was integrated into the east grounds to preserve views of the Capitol. The glazed entry here is a tour marker.
+cRotunda,Capitol Rotunda,U.S. Capitol,2278,-36.5,81,24,CAPITOL.md,"The Rotunda rises about 55 metres to Constantino Brumidi’s 1865 fresco. Look up, then approach a marked door to explore the historic rooms. Photography by Architect of the Capitol."
+cStatuary,National Statuary Hall,U.S. Capitol,2284,-8.6,180,13,CAPITOL.md,The House met in this amphitheater until 1857. State contributions to the National Statuary Hall Collection began under an 1864 law. The figures here are studies of scale.
+cCrypt,Capitol Crypt,U.S. Capitol,2284,-32.9,0,3,CAPITOL.md,Forty sandstone columns support the Rotunda floor. A marble star marks the origin of Washington’s four quadrants. Nobody was buried in the Crypt.
+cOldSenate,Old Senate Chamber,U.S. Capitol,2284,-66.2,0,6,CAPITOL.md,"The Senate occupied this chamber from 1819 to 1859. The desk arcs, red canopy and two galleries interpret the mid-19th-century room."
+cCourt,Old Supreme Court Chamber,U.S. Capitol,2284,-66.2,0,6,CAPITOL.md,The Court met here from 1810 until 1860. Benjamin Henry Latrobe designed a series of lobed vaults supported independently of the older building.
+cSenate,Senate Chamber,U.S. Capitol,2284,-110.5,0,4,CAPITOL.md,One hundred desks face a raised marble rostrum. Dark marble pilasters recall the chamber’s 1949–50 reconstruction.
+cSenateGallery,Senate visitors’ gallery,U.S. Capitol,2285.8,-109.4,354,-16,CAPITOL.md,The gallery surrounds the chamber above the floor. Approach the rear door to descend.
+cHouse,House Chamber,U.S. Capitol,2284,57.5,0,4,CAPITOL.md,"The House chamber has fan-shaped seating, walnut paneling, marble pilasters and an American flag behind the Speaker. Seating is representative."
+cHouseGallery,House visitors’ gallery,U.S. Capitol,2285.8,58.6,354,-16,CAPITOL.md,The gallery surrounds the chamber above the floor. Approach the rear door to descend.
+cVisitor,Emancipation Hall,U.S. Capitol,2365,-33.5,264,5,CAPITOL.md,"The Visitor Center opened in 2008. This interpretation includes the plaster model of Freedom, public exhibits and a reduced visitor-services area."
+cExhibition,Exhibition Hall,U.S. Capitol,2337,-30.5,0,2,CAPITOL.md,"Explore original displays on the history of Congress, a scale study of the dome and an interpretation of the Democracy Lab."
+cCafe,Capitol Café,U.S. Capitol,2343.1,-1.4,84,0,CAPITOL.md,A compact interpretation of the Visitor Center restaurant. The gift shop is across Emancipation Hall.
+cShop,Capitol Gift Shop,U.S. Capitol,2343.3,-69.2,99,0,CAPITOL.md,"One representative shop with display tables, bookshelves and souvenirs."
+monument,Washington Monument,Washington Monument,-181,5,89,21,ACCURACY.md,The change in marble near the 150-foot mark records a long pause in construction. Walk around the plaza to the east entrance for the elevator.
+wamoLift,Monument elevator,Washington Monument,13.1,1,270,4,ACCURACY.md,Use the elevator control here to visit the 500-foot observation level.
+wamoTop,Observation level,Washington Monument,-0.7,2.5,270,-8,ACCURACY.md,Eight openings look out over Washington from 500 feet up. Move along the perimeter for different views. Return using the central elevator.
+wwii,World War II Memorial,Memorials,-402,9,270,3,ACCURACY.md,Two arches and 56 pillars encircle the Rainbow Pool. The bronze wreaths represent American agriculture and industry.
+rainbow,Rainbow Pool,Memorials,-431,9,270,2,ACCURACY.md,Walk the oval plaza between the Atlantic and Pacific pavilions.
+archives,National Archives,Federal architecture,1072,-273,180,11,ACCURACY.md,The monumental south entrance faces Constitution Avenue.
+supreme,Supreme Court,Federal architecture,2563,-127,90,11,ACCURACY.md,The marble west portico faces the Capitol across First Street.
+library,Library of Congress,Federal architecture,2538,88,90,11,ACCURACY.md,The Thomas Jefferson Building combines a symmetrical façade and copper dome.
+agriculture,Department of Agriculture,Federal architecture,458,77,0,11,ACCURACY.md,A columned portico faces the south edge of the Mall.
+commerce,Commerce Building,Federal architecture,218,-268,180,11,ACCURACY.md,This long limestone block forms the western end of Federal Triangle.
+justice,Department of Justice,Federal architecture,893,-267,180,11,ACCURACY.md,The main block surrounds a series of interior courts.
+triangle,Federal Triangle,Federal architecture,375,-270,180,11,ACCURACY.md,Federal buildings follow the angles of Pennsylvania Avenue and the Mall.
+pool,Lincoln Reflecting Pool,The Mall,-1126,20.4,89.02,2,ACCURACY.md,A long reflecting surface connects the east-facing Lincoln Memorial to the World War II Memorial. Look along the water toward the Washington Monument.
+poolWest,Lincoln Memorial vista,The Mall,-965,-12.8,264,3,ACCURACY.md,Look west across the water to the memorial chamber.
+lawn,National Mall,The Mall,819,-46,89,2,ACCURACY.md,"Eight central lawns, bordered by broad gravel walks and elm groves, preserve the uninterrupted view east."
+capitolPool,Capitol Reflecting Pool,The Mall,1816,-35,90,5,ACCURACY.md,The Grant Memorial frames the base of Capitol Hill beyond this pool.
+tidal,Tidal Basin,The Mall,-309,297,162,0,ACCURACY.md,Set the month to March or April to explore the cherry blossom landscape.
+shore,Potomac River,The Mall,-1466,34,250,0,ACCURACY.md,"Beyond the memorial circle, the river curves around West Potomac Park."
+v-jefferson,Thomas Jefferson Memorial,Memorials,-110.2,834.9,180,14,MEMORIALS.md,The portico faces the Tidal Basin. Walk up the marble staircase to the bronze figure beneath the shallow dome.
+v-dome,Jefferson dome,Memorials,-168.5,862.9,123,11,MEMORIALS.md,John Russell Pope drew on the Pantheon in Rome. A shallow dome rises above a ring of Ionic columns.
+v-jh,Jefferson rotunda,Memorials,-110.5,888.1,180,14,MEMORIALS.md,The bronze likeness by Rudulph Evans is 19 feet tall. The figure faces the White House across the Tidal Basin.
+v-dc,D.C. War Memorial,Memorials,-713.0,186.2,180,13,MEMORIALS.md,This 1931 memorial to Washington residents who served in World War I was designed to double as a bandstand.
+v-island,Signers Memorial,Memorials,-658.5,-177,0,-7,MEMORIALS.md,"On this island, 56 granite stones honor the signers of the Declaration of Independence. The blocks are grouped by state."
+v-einstein,Albert Einstein Memorial,Memorials,-1140.8,-314.9,351,9,MEMORIALS.md,Einstein sits with a page of equations. The paving interprets the star map in front of the statue.
+v-wall,Vietnam Veterans Memorial,Memorials,-1073.7,-192.6,334,-3,MEMORIALS.md,Maya Lin angled the two arms toward the Lincoln Memorial and Washington Monument. Engraving marks suggest the density of names. They do not transcribe the roll.
+v-soldiers,The Three Servicemen,Memorials,-1114.7,-121.9,216,4,MEMORIALS.md,Three bronze figures face the Wall. The model represents their grouping and stance in simplified form.
+v-women,Vietnam Women’s Memorial,Memorials,-1015.3,-112.9,357,-5,MEMORIALS.md,Glenna Goodacre’s bronze portrays three women caring for a wounded service member.
+v-korea,Korean War Veterans Memorial,Memorials,-1053.5,192.7,282,2,MEMORIALS.md,Nineteen stainless-steel figures advance toward the Pool of Remembrance. Their positions follow mapped sculpture points.
+v-korea-pool,Pool of Remembrance,Memorials,-1028.9,193.4,271,-4,MEMORIALS.md,A low granite wall circles the water. Its engraved texture is an interpretation of the names on the Wall of Remembrance.
+v-king,"Martin Luther King, Jr. Memorial",Memorials,-758.8,373.8,292,11,MEMORIALS.md,"The central Stone of Hope advances toward the Tidal Basin, leaving an opening between the two halves of the Mountain of Despair."
+v-fdr,Franklin Delano Roosevelt Memorial,Memorials,-776,630,239,1,MEMORIALS.md,A wheelchair portrait opens a sequence of four outdoor rooms. Each room reflects a term of Roosevelt’s presidency.
+v-bread,The Depression Breadline,Memorials,-712,644,219,1,MEMORIALS.md,George Segal’s group evokes the struggle to find food during the Great Depression.
+v-fala,Roosevelt and Fala,Memorials,-617,720,221,1,MEMORIALS.md,"The seated president looks out across the third room, accompanied by Fala, his Scottish terrier."
+v-eleanor,Eleanor Roosevelt,Memorials,-589,734,226,1,MEMORIALS.md,Eleanor Roosevelt later represented the United States at the United Nations and helped draft the Universal Declaration of Human Rights.
+v-grant,Ulysses S. Grant Memorial,Memorials,1924.6,-15.1,45,14,MEMORIALS.md,"Grant faces west, framed by four lions. The northern group depicts cavalry, and the southern group depicts artillery."
+mCorona,African American History and Culture,Museums & gardens,202.4,-83.2,19,10,MUSEUMS.md,The three flaring tiers recall a carved Yoruban column capital. The bronze-colored screen filters daylight. Its filigree here is an original pattern.
+mAmerican,American History Museum,Museums & gardens,474.5,-101.5,344,9,MUSEUMS.md,Repetitive marble bays and a strong cornice give this postwar building the rhythm of the classical facades around it.
+mNatural,Natural History Museum,Museums & gardens,813.4,-81.2,355,14,MUSEUMS.md,An arched window above a classical portico announces the rotunda. The low wings added in the 1960s extend far beyond the original block.
+mSculpture,National Gallery Sculpture Garden,Museums & gardens,1070.4,-173.7,0,2,MUSEUMS.md,"A ring of trees frames the central fountain. Look for studies of a stepped pyramid, a spider, a typewriter eraser and an Art Nouveau Métro entrance."
+mWest,National Gallery of Art · West,Museums & gardens,1326.6,-109.5,6,14,MUSEUMS.md,"John Russell Pope designed a long neoclassical building with a domed rotunda, paired courtyards and Tennessee marble facades."
+mEast,National Gallery of Art · East,Museums & gardens,1527.5,-148,43,12,MUSEUMS.md,I. M. Pei drew two triangles within a trapezoidal site. Angled marble towers rise above the skylit atrium.
+mFreer,Freer Gallery of Art,Museums & gardens,678.2,92.8,164,11,MUSEUMS.md,The Renaissance Revival gallery has an open court and a pink granite exterior. A separate pavilion in the Haupt Garden marks the Sackler Gallery.
+mSackler,Sackler Gallery,Museums & gardens,771.1,198.2,349,10,MUSEUMS.md,A cluster of pyramidal roofs identifies the granite entrance pavilion. The galleries extend beneath the garden.
+mAfrican,National Museum of African Art,Museums & gardens,852,198,349,10,MUSEUMS.md,The entrance pavilion and its vaulted roof stand above galleries under the Haupt Garden.
+mCastle,Smithsonian Castle,Museums & gardens,798.6,-18.1,174,11,MUSEUMS.md,James Renwick Jr. gave the original Smithsonian building its irregular towers and red sandstone walls. This view omits renovation barriers.
+mHaupt,Enid A. Haupt Garden,Museums & gardens,806.2,169.8,0,7,MUSEUMS.md,"The parterre, Fountain Garden and Moongate Garden sit above underground galleries. This is an interpretation of the planted garden before construction barriers."
+mIndustries,Arts and Industries Building,Museums & gardens,926,55.4,167,14,MUSEUMS.md,"The Victorian exhibition building uses contrasting brick courses, tall arched openings and steep towers. The exterior follows the historic structure."
+mHirshGarden,Hirshhorn Sculpture Garden,Museums & gardens,1071.9,33.2,180,5,MUSEUMS.md,"A shallow reflecting pool, stone walls and tree-lined courts interpret the renovated garden. The current installation and underground passage are not fully reproduced."
+mHirshhorn,Hirshhorn Museum,Museums & gardens,1058.2,79.1,166,16,MUSEUMS.md,Gordon Bunshaft’s concrete drum stands on four piers. Walk beneath the ring into the open court and follow the line of the window facing the Mall.
+mHirshhornCourt,Hirshhorn courtyard,Museums & gardens,1069.2,129,180,6,MUSEUMS.md,The curved inner windows look out on the bronze fountain. The drum measures about 70 metres across.
+mAir,Air and Space Museum,Museums & gardens,1322.8,60.1,165,11,MUSEUMS.md,Tall glass halls between the massive stone exhibition blocks are a defining feature of Gyo Obata’s design.
+mNative,National Museum of the American Indian,Museums & gardens,1683.9,68.3,215,12,MUSEUMS.md,Bands of golden Kasota limestone evoke a wind-eroded landscape. The walls curve above the water features and planted grounds.
+mConservatory,U.S. Botanic Garden,Museums & gardens,1934.4,88.9,173,11,MUSEUMS.md,"Eleven arches face the Mall. Behind the limestone orangery, the glasshouse rises about 28 metres above the tropical canopy."
+mBartholdi,Bartholdi Fountain,Museums & gardens,1978.7,277.3,314,10,MUSEUMS.md,Frédéric Auguste Bartholdi’s cast-iron fountain pairs allegorical figures and water with lamps. The monument rises about nine metres.
+carousel,Smithsonian National Carousel,The Mall,922.1,20.4,161,5,CAROUSEL.md,"This 1947 ride came from Gwynn Oak, Maryland. Sharon Langley rode it with her father when the park desegregated in 1963. The restored carousel reopened here in April 2026."

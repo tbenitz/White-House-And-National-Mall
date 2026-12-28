@@ -1,0 +1,6 @@
+{
+  "name": "white-house-and-national-mall",
+  "private": true,
+  "scripts": { "offline": "node tools/offline.mjs", "test": "node test/verify.cjs" },
+  "devDependencies": { "esbuild": "0.28.2", "playwright": "1.62.1" }
+}
